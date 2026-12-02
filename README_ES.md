@@ -13,10 +13,12 @@ Este repositorio reúne una **propuesta de investigación y contribución a la i
 
 El alcance inicial comprende estos dos perfiles de producto BEOK/Tuya:
 
-- `if6pqia2gbtvqa6l`
-- `wb5zvenpm04lf9xd`
+| Dispositivo identificado | Identificador de producto Tuya |
+| --- | --- |
+| **BEOK BOT-W506-WIFI** | `if6pqia2gbtvqa6l` |
+| Segundo termostato BEOK; modelo comercial exacto pendiente de confirmar | `wb5zvenpm04lf9xd` |
 
-La compatibilidad con otros perfiles o versiones de firmware requiere una comprobación independiente.
+El segundo perfil no se identifica como BOT-W506-WIFI. La compatibilidad con otros perfiles o versiones de firmware requiere una comprobación independiente; estos resultados no se generalizan al catálogo BEOK.
 
 ## Qué se ha comprobado
 
@@ -25,6 +27,20 @@ En pruebas privadas se recibieron programas reales mediante MQTT de Tuya oficial
 Esas escrituras utilizaron una ruta de nube alternativa mediante un cliente LocalTuya existente. **La escritura de horarios mediante el SDK oficial de Tuya sigue sin verificarse.** El funcionamiento del prototipo no demuestra que esa ruta oficial esté disponible.
 
 El codec comprueba el formato y que los valores puedan representarse correctamente. Los límites de temperatura permitidos por cada termostato deberán validarse en la futura integración.
+
+## Capturas del prototipo
+
+### Programa semanal
+
+![Programa semanal del BEOK BOT-W506-WIFI en Home Assistant](https://github.com/user-attachments/assets/b5cfe332-6e23-4184-8fba-f1fa4fba7c1d)
+
+Captura real y autorizada del prototipo del **BEOK BOT-W506-WIFI** (`if6pqia2gbtvqa6l`). La tarjeta visual es independiente del soporte propuesto. Las escrituras del prototipo utilizan una vía cloud auxiliar; guardar horarios mediante el SDK oficial de Tuya sigue pendiente de verificación.
+
+### Diálogo de copia
+
+![Diálogo de copia del BEOK BOT-W506-WIFI con lunes y martes seleccionados](https://github.com/user-attachments/assets/a148b3bb-17b8-4f7e-a074-49f728e6c787)
+
+Diálogo de copia del mismo prototipo BOT-W506-WIFI, con **lunes y martes** seleccionados. Se canceló sin guardar ni enviar cambios; la captura muestra la preparación de una copia, no una operación completada.
 
 ## Cómo revisar las pruebas
 
@@ -47,7 +63,7 @@ Más información:
 - [Descripción técnica en inglés](README.md).
 - [Propuesta para los mantenedores](UPSTREAM_PROPOSAL.md).
 
-El material público excluye identidades de dispositivos, cuentas, horarios privados y capturas de la instalación utilizada para investigar.
+Los ejemplos y las pruebas del codec siguen utilizando datos sintéticos. Se incluyen dos capturas reales del prototipo BOT-W506-WIFI, compartidas con autorización del usuario. No se incluyen volcados privados de diagnóstico.
 
 ## Participación y revisión técnica
 
