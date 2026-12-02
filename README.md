@@ -8,12 +8,30 @@ This is a preparatory contribution package for Home Assistant's **official Tuya 
 
 Two BEOK/Tuya thermostat product profiles have been examined privately:
 
-- `if6pqia2gbtvqa6l`
-- `wb5zvenpm04lf9xd`
+| Identified device | Tuya product ID |
+| --- | --- |
+| **BEOK BOT-W506-WIFI** | `if6pqia2gbtvqa6l` |
+| Second BEOK thermostat; exact commercial model not yet confirmed | `wb5zvenpm04lf9xd` |
+
+The second profile is not identified as BOT-W506-WIFI. These findings do not establish compatibility with the rest of the BEOK range.
 
 Schedule reports were received through the official integration's Tuya MQTT connection after the prototype added the missing RAW datapoint mappings. Editing was verified privately on both products, and multi-day copying on one product, using an alternative cloud route through an existing LocalTuya client. **Writing schedules through the official Tuya SDK has not been verified.** Successful writes through the prototype do not establish that capability.
 
-Public examples and tests use synthetic schedules. Device identities, accounts, private schedules, and capture timestamps are excluded.
+The codec examples and test fixtures use synthetic schedules. The two screenshots below are real views of the BOT-W506-WIFI prototype, shared with the user's authorization. Private raw diagnostic dumps are not included.
+
+## Prototype screenshots
+
+### Weekly programme
+
+![BEOK BOT-W506-WIFI weekly programme in Home Assistant](https://github.com/user-attachments/assets/b5cfe332-6e23-4184-8fba-f1fa4fba7c1d)
+
+Real, user-authorized screenshot of the **BEOK BOT-W506-WIFI** prototype (`if6pqia2gbtvqa6l`). The dashboard card is separate from the proposed backend. The prototype uses an auxiliary cloud route for writes; schedule writes through the official Tuya SDK remain unverified.
+
+### Copy dialog
+
+![BEOK BOT-W506-WIFI copy dialog with Monday and Tuesday selected](https://github.com/user-attachments/assets/a148b3bb-17b8-4f7e-a074-49f728e6c787)
+
+Copy dialog from the same BOT-W506-WIFI prototype, with **Monday and Tuesday** selected. It was cancelled without saving or sending changes; this screenshot shows the preparation of a copy, not a completed operation.
 
 ## Observed format
 
