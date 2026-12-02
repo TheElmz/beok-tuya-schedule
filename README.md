@@ -50,6 +50,12 @@ See [UPSTREAM_PROPOSAL.md](UPSTREAM_PROPOSAL.md) for the proposed division betwe
 
 ## Project status
 
-Maintained in [TheElmz/beok-tuya-schedule](https://github.com/TheElmz/beok-tuya-schedule). This is an experimental reference project for technical review, not a release-ready integration. No upstream issue or pull request has been submitted.
+Published at [TheElmz/beok-tuya-schedule](https://github.com/TheElmz/beok-tuya-schedule). This is an experimental reference project for technical review, not a release-ready integration. No upstream issue or pull request has been submitted.
 
-Code and documentation were prepared with AI assistance. The synthetic tests do not substitute for review of an upstream implementation or verification of its official transport. Any upstream contribution must follow the [Open Home Foundation AI policy](https://contributors.home-assistant.io/start/ai-policy/), including human review and understanding before submission.
+## Authorship and technical review
+
+The repository owner supplied the requirements, device context, interface examples and feedback that guided the prototype. The owner is sharing the results as a thermostat user and does not claim to be the programmer, technical maintainer or code reviewer.
+
+ChatGPT generated the reference code, tests and technical documentation, and executed the documented checks with the available tools. No independent review by a human programmer has been completed. Passing the synthetic tests does not establish that the code is ready for an official integration.
+
+The project is shared so others can examine and build on the findings. Independent human technical review, adaptation to the official Tuya transport, and an identified technical maintainer remain pending. Any upstream contribution must follow the [Open Home Foundation AI policy](https://contributors.home-assistant.io/start/ai-policy/), including human review and understanding before submission.
