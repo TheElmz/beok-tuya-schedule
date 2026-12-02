@@ -1,0 +1,66 @@
+{
+  "origin": "synthetic, deliberately unrelated to the household validation schedules",
+  "periods": [
+    {
+      "time": "05:15",
+      "temperature_c": 17.5
+    },
+    {
+      "time": "07:05",
+      "temperature_c": 20.5
+    },
+    {
+      "time": "10:45",
+      "temperature_c": 18.5
+    },
+    {
+      "time": "13:20",
+      "temperature_c": 21.0
+    },
+    {
+      "time": "17:10",
+      "temperature_c": 22.5
+    },
+    {
+      "time": "22:40",
+      "temperature_c": 16.5
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "dp_id": 104,
+      "raw": "AQUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 2,
+      "dp_id": 107,
+      "raw": "AgUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 3,
+      "dp_id": 108,
+      "raw": "AwUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 4,
+      "dp_id": 110,
+      "raw": "BAUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 5,
+      "dp_id": 111,
+      "raw": "BQUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 6,
+      "dp_id": 112,
+      "raw": "BgUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    },
+    {
+      "day": 7,
+      "dp_id": 113,
+      "raw": "BwUPAK8HBQDNCi0AuQ0UANIRCgDhFigApQ=="
+    }
+  ]
+}
