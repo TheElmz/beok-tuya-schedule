@@ -49,4 +49,10 @@ Más información:
 
 El material público excluye identidades de dispositivos, cuentas, horarios privados y capturas de la instalación utilizada para investigar.
 
-El código y la documentación se han preparado con ayuda de IA. La propuesta aún no se ha enviado a los mantenedores: su [política de contribución](https://contributors.home-assistant.io/start/ai-policy/) exige revisión y comprensión humana antes del envío.
+## Participación y revisión técnica
+
+El titular de esta cuenta aportó las necesidades, el contexto de los dispositivos, ejemplos de la interfaz y comentarios que guiaron el prototipo. Comparte los resultados como usuario de los termostatos; no se presenta como programador, mantenedor técnico ni revisor del código.
+
+ChatGPT generó el código de referencia, las pruebas y la documentación técnica, y ejecutó las comprobaciones documentadas con las herramientas disponibles. Todavía no se ha realizado una revisión independiente por una persona con conocimientos de programación. Superar las pruebas sintéticas no convierte este código en una integración oficial terminada.
+
+El proyecto se comparte para que otras personas puedan examinar y aprovechar los hallazgos. Siguen pendientes la revisión técnica humana, la adaptación a la conexión oficial de Tuya y la participación de un mantenedor técnico. La propuesta aún no se ha enviado a Home Assistant: su [política de contribución](https://contributors.home-assistant.io/start/ai-policy/) exige revisión y comprensión humana antes del envío.
