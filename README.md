@@ -1,0 +1,55 @@
+# BEOK weekly schedules: official Tuya integration proposal
+
+[Leer en español](README_ES.md)
+
+This is a preparatory contribution package for Home Assistant's **official Tuya integration**. It contains documentation, a standalone Python codec, and synthetic tests. It is not an installable Home Assistant integration, and no upstream pull request has been submitted.
+
+## Verified scope
+
+Two BEOK/Tuya thermostat product profiles have been examined privately:
+
+- `if6pqia2gbtvqa6l`
+- `wb5zvenpm04lf9xd`
+
+Schedule reports were received through the official integration's Tuya MQTT connection after the prototype added the missing RAW datapoint mappings. Editing was verified privately on both products, and multi-day copying on one product, using an alternative cloud route through an existing LocalTuya client. **Writing schedules through the official Tuya SDK has not been verified.** Successful writes through the prototype do not establish that capability.
+
+Public examples and tests use synthetic schedules. Device identities, accounts, private schedules, and capture timestamps are excluded.
+
+## Observed format
+
+Each day uses `week_program_13_N`, where `N` is Monday `1` through Sunday `7`:
+
+| Day | DP ID |
+| --- | --- |
+| 1 | 104 |
+| 2 | 107 |
+| 3 | 108 |
+| 4 | 110 |
+| 5 | 111 |
+| 6 | 112 |
+| 7 | 113 |
+
+A base64 RAW value decodes to **25 bytes**:
+
+- One byte identifies the day, from `1` to `7`.
+- Six four-byte periods follow: hour, minute, then an unsigned 16-bit big-endian temperature in tenths of a degree Celsius.
+
+These observations apply to the two listed product IDs. Other products and firmware variants require separate evidence.
+
+## Codec and tests
+
+`beok_codec.py` provides `decode_day` and `encode_day(day, periods, product_id=...)`. Validation covers the payload format and numerical representability. It does **not** guarantee that a temperature is permitted by a thermostat's current limits or firmware.
+
+Run the synthetic tests from this package directory:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+See [UPSTREAM_PROPOSAL.md](UPSTREAM_PROPOSAL.md) for the proposed division between device handlers and Home Assistant Core. A dashboard card remains a separate concern.
+
+## Project status
+
+Maintained in [TheElmz/beok-tuya-schedule](https://github.com/TheElmz/beok-tuya-schedule). This is an experimental reference project for technical review, not a release-ready integration. No upstream issue or pull request has been submitted.
+
+Code and documentation were prepared with AI assistance. The synthetic tests do not substitute for review of an upstream implementation or verification of its official transport. Any upstream contribution must follow the [Open Home Foundation AI policy](https://contributors.home-assistant.io/start/ai-policy/), including human review and understanding before submission.
